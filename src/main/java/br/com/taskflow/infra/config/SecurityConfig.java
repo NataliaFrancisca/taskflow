@@ -23,7 +23,7 @@ public class SecurityConfig {
                             req.requestMatchers(
                                     "/api/login",
                                     "/api/user",
-                                    "/api/task"
+                                    "/api/tasks/**"
                             ).permitAll();
                         }
                 )
